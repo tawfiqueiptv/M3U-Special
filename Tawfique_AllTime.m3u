@@ -345,6 +345,8 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="𝗜𝘀𝗹𝗮𝗺𝗶𝗰", Peace TV
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8#tawfique-iptv
 
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", T-Sports
+http://103.89.248.26:8082/1LIVE/tracks-v1/index.fmp4.m3u8?token=97b7287593491803506930b6210f9f8c6eb4c1ac-4014340cb0e3c78fa75f33cc9f561534-1795901053-1795890253#tawfique-iptv 
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_3.m3u8#tawfique-iptv 
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", A Sports
