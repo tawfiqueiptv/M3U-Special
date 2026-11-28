@@ -106,6 +106,8 @@ https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8#tawfique-iptv
 https://tvsen6.aynaott.com/channel52/index.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢", Gazi TV
 https://is.gd/8XFIMg#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Bangladeshi", Duronto TV
+https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢", BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8#tawfique-iptv
 
@@ -151,6 +153,8 @@ https://d47ddb99.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ft
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist_b2628000.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Indian", Dangal 
 https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Indian",Epic Crimes
+https://cc-wsuyg2uxeak04.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/d5d8c6ba-3696-4607-ba67-d2729bfd2265/2.m3u8#tawfique-iptv
 
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8#tawfique-iptv
@@ -170,6 +174,8 @@ https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8#tawfique-iptv
 https://vods2.aynaott.com/hindimovies/index.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies", Zee Cinema 
 https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies", Sony Movies
+https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies", Bolly Flix 
 https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/ece6e311-8eb0-4fdf-8378-d337cba07ec2/0.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies", MH One 
@@ -182,8 +188,6 @@ https://moviethls.wns.live/hls/stream.m3u8#tawfique-iptv
 https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies", Movies Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/468p-d/index.m3u8#tawfique-iptv
-#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies", Sony Flix 
-https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies", Colors Bangla Cinema
 https://s3.itcnbd.live/server-12/stream/NDc.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Movies", Zee Bangla Sonar
