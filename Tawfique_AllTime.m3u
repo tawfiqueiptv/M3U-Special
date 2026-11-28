@@ -345,8 +345,6 @@ https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8#tawfique-iptv
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_3.m3u8#tawfique-iptv 
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", A Sports
 https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8#tawfique-iptv
-#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports",Crickbuzz 
-https://live.msnetworks.net/ptv-sports/audio.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", TEN Cricket 
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", Willow Sports 
@@ -392,7 +390,9 @@ https://dqw6u0upa8l21.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", Unbeaten Sports
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", Sports Grid
-https://sportsgrid-tribal.amagi.tv/playlistR432p.m3u8#tawfique-iptv
+https://tvsen6.aynaott.com/SportsGrid/index.m3u8?e=1784102516&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=805223f37eb8e43994f002e68e736eea#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports",Crickbuzz 
+https://live.msnetworks.net/ptv-sports/audio.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="Sports", Ride I Strongman Horse 
 https://sportsgrid-tribal.amagi.tv/playlistR432p.m3u8#tawfique-iptv
 
