@@ -109,8 +109,6 @@ https://is.gd/2Uvb1o#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢", BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8#tawfique-iptv
 
-
-
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢 News", ATN News
 https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢 News",Channel 24
@@ -225,6 +223,21 @@ https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720
 https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8#tawfique-iptv
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 News",NDTV Hindi
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679-b/ndtvindia/master.m3u8#tawfique-iptv
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="World News",BBC News
+https://tvsen1.aynaott.com/shn6jGTk/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="World News",CNN
+https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="World News", Aljazeera News 
+https://live-hls-apps-aje-fa.getaj.net/AJE/01.m3u8#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="World News", DW News
+https://tvsen6.aynaott.com/Qq3s5WR2/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="World News", Fox News
+https://tvsen6.aynaott.com/foxnewszsderh/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="World News", Sky News
+https://tvsen5.aynaott.com/skynews/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
+#EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="World News", ABC News
+https://tvsen6.aynaott.com/ABCxzdsdNews/tracks-v1a1/mono.ts.m3u8#tawfique-iptv
 
 #EXTINF:-1 tvg-logo="https://tinyurl.com/24fgpxon" group-title="IPTV",Me Tv
 https://iptvbd.live/metv1080/1080.m3u8#tawfique-iptv
